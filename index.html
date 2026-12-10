@@ -33,5 +33,75 @@
    </header> 
 
 <script src="script.js"></script>
+
+<main class="page">
+    <section class="kpi-grid">
+
+        <article class="kpi-card">
+            <span>ROVERS ONLINE</span>
+            <h2 id="online-count">6 / 6</h2>
+            <p>Active Rover Units</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>AVERAGE BATTERY</span>
+            <h2 id="average-battery">76%</h2>
+            <p>Fleet Battery Level</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>OPEN ALERTS</span>
+            <h2 id="alert-count">0</h2>
+            <p>Requires Attention</p>
+        </article>
+
+        <article class="kpi-card">
+            <span>DISTANCE TODAY</span>
+            <h2 id="distance">13.6KM</h2>
+            <p>Total Simulated Distance</p>
+        </article>
+
+    </section>
+
+    <section id="dashboard" class="section-heading">
+        <div>
+            <h2>Fleet Overview</h2>
+            <p>Monitor all campus rover activities.</p>
+        </div>  
+        <span class="live-tag">● LIVE MONITORING</span>
+    </section>
+
+    <section class="panel" id="fleet">
+        <div class="panel-title">
+            <div>
+                <h2>Fleet Management</h2>
+                <p>Campus rover information</p>
+            </div>
+        <input type="search" id="rover-search" placeholder="Search rover or zone...">
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rover ID</th>
+                        <th>Zone</th>
+                        <th>Status</th>
+                        <th>Battery</th>
+                        <th>Temperature</th>
+                        <th>Sonar Distance</th>
+                        <th>Speed</th>
+                    </tr>
+                </thead>
+
+                <tbody id="fleet-body">
+
+                </tbody>
+            </table>
+        </div>
+            <p class="table-note"> Select a rover row to view its sensor readings and telemetry history. </p>
+
+    </section>  
+</main>
 </body>
 </html>
